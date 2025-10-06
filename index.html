@@ -1,0 +1,110 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>New Year Concert 2025 — Thomas Colony</title>
+  <style>
+    :root{--accent:#D6336C;--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#061025 0%, #071022 60%);color:#fff;line-height:1.4}
+    .container{max-width:960px;margin:36px auto;padding:20px}
+    .card{background:rgba(255,255,255,0.03);border-radius:12px;padding:22px;box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    header{display:flex;gap:16px;align-items:center}
+    .logo{width:80px;height:80px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#6f42c1);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px}
+    h1{margin:0;font-size:24px}
+    p.lead{color:var(--muted);margin:8px 0 18px}
+    .grid{display:grid;grid-template-columns:1fr 340px;gap:18px}
+    .info{padding-right:6px}
+    .info .meta{display:flex;gap:10px;flex-wrap:wrap}
+    .meta .pill{background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:8px;font-size:14px;color:var(--muted)}
+    .buy{background:#07142a;padding:16px;border-radius:10px}
+    .price{font-size:22px;margin:6px 0}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+    .copy{display:inline-block;margin-top:10px;font-size:14px}
+    .small{font-size:13px;color:var(--muted)}
+    footer{text-align:center;margin-top:18px;color:var(--muted);font-size:13px}
+    .steps{margin-top:12px;background:rgba(255,255,255,0.02);padding:10px;border-radius:8px}
+    .qr{width:100%;height:120px;background:linear-gradient(90deg,#07142a,#061025);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+    @media(max-width:880px){.grid{grid-template-columns:1fr;}.logo{width:64px;height:64px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <div class="logo">NY<br>2025</div>
+        <div>
+          <h1>New Year Concert — Thomas Colony</h1>
+          <p class="lead">Join us for an unforgettable night of live music, lights and celebration. Bring your friends & family — welcome 2026 with a blast!</p>
+          <div class="meta">
+            <div class="pill">📅 31 December 2025</div>
+            <div class="pill">🕖 7:00 PM onwards</div>
+            <div class="pill">📍 Thomas Colony</div>
+            <div class="pill">🎫 ₹1000 / ticket</div>
+            <div class="pill">🪑 1000 seats total</div>
+          </div>
+        </div>
+      </header><div class="grid" style="margin-top:18px">
+    <div class="info">
+      <h3>How to book</h3>
+      <p class="small">We made booking simple. Click <strong>Book Now</strong> to open our booking form and complete payment via UPI. After you submit the form with the payment screenshot, we will verify and send a confirmation message automatically.</p>
+
+      <div class="steps">
+        <ol>
+          <li>Click <strong>Book Now</strong> (opens booking form).</li>
+          <li>Fill your name, phone and number of tickets.</li>
+          <li>Pay ₹1000 x tickets to the UPI ID and upload screenshot in the form.</li>
+          <li>After verification you will receive booking confirmation by message.</li>
+        </ol>
+      </div>
+
+      <h4 style="margin-top:12px">Contact</h4>
+      <p class="small">For questions call: <strong>+91 8482871172</strong></p>
+
+      <h4 style="margin-top:12px">Performers</h4>
+      <p class="small">Live Music & Celebration</p>
+    </div>
+
+    <aside class="buy">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <div class="small">Ticket price</div>
+          <div class="price">₹1000</div>
+        </div>
+        <div style="text-align:right">
+          <div class="small">UPI</div>
+          <div class="small">rencymaryjohn9-4@okaxis</div>
+        </div>
+      </div>
+
+      <div style="margin-top:12px">
+        <!-- Replace FORM_LINK with your Google Form share link -->
+        <a class="btn" id="bookBtn" href="FORM_LINK" target="_blank">Book Now</a>
+        <div class="copy">
+          <button onclick="copyUPI()" class="btn" style="background:#334155;padding:8px 10px;margin-top:8px">Copy UPI ID</button>
+        </div>
+      </div>
+
+      <div style="margin-top:12px" class="small">Or scan UPI QR (create one with your banking app and replace this area with a QR image).</div>
+      <div class="qr" style="margin-top:8px">[Add UPI QR here]</div>
+
+      <div style="margin-top:12px" class="small">Auto-confirmation: After we verify your payment we will send confirmation automatically.</div>
+    </aside>
+  </div>
+
+  <footer>
+    <div>Made for <strong>New Year Concert — Thomas Colony</strong> • Organizer: Rency Mary John</div>
+  </footer>
+</div>
+
+  </div><script>
+  function copyUPI(){
+    const upi = 'rencymaryjohn9-4@okaxis';
+    navigator.clipboard?.writeText(upi).then(()=>{
+      alert('UPI ID copied: ' + upi);
+    }).catch(()=>{ prompt('Copy UPI ID', upi); });
+  }
+</script></body>
+</html>
